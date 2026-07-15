@@ -1,0 +1,87 @@
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+* {
+  margin: 0;
+  border: 0;
+  box-sizing: border-box;
+  background-color: #282c34;
+  color: white;
+}
+
+
+.container {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  max-width: 900px;
+  align-self: center;
+  gap: 3rem;
+}
+
+.pageContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid whitesmoke;
+}
+
+.aboutMe {
+  display: grid;
+  gap: 1rem;
+}
+
+.learned {
+  display: grid;
+  gap: 1rem;
+}
+
+.skills {
+  display: grid;
+  gap: 1rem;
+  columns: 2;
+}
+
+.skillContainer {
+  display: grid;
+  gap: 1rem;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+  border-top: 1px solid white;
+}
+
+.skill1 {
+  grid-column: 1/2;
+}
+
+.skill2 {
+  grid-column: 2/2;
+}
+
+ul {
+  display: grid;
+  gap: 1rem;
+}
